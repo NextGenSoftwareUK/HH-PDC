@@ -1270,7 +1270,7 @@ window.loadStarHolon = async function(placeId, holonId) {
     // Auth first
     const authRes = await fetch('http://127.0.0.1:5001/api/Avatar/authenticate', {
       method:'POST', headers:{'Content-Type':'application/json'},
-      body: JSON.stringify({username:'OASIS_ADMIN', password:'Uppermall1!'})
+      body: JSON.stringify({username:'OASIS_ADMIN', password:''})
     });
     const authData = await authRes.json();
     const jwt = authData?.result?.result?.jwtToken;
